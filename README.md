@@ -1,10 +1,10 @@
 # 概要
 AIの調査支援から不労所得　が理想
 
-##AIについて
+## AIについて
 無料枠があるGeminiのAPIを使う
 
-##構造
+## 構造
 ```
 ai-research-tool/
 ├── schemas/
@@ -27,14 +27,14 @@ ai-research-tool/
 └── README.md
 ```
 
-##ロードマッ
+## ロードマッ
 - [x] Gemini APIの接続
 - [x] スキーマで構造の定義を定義
 - [x] Excelへの出力
 - [ ] Geminiからのデータのファクトチェック構造
 - [ ] 他サービスへの転用
 
-##Setup
+## Setup
 - Node.js 22.x
 - npm
 ```
