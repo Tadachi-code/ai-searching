@@ -1,0 +1,45 @@
+
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "企業情報調査",
+  "description": "企業の基本情報を収集するための定義",
+  "type": "object",
+  "additionalProperties": false,
+
+  "properties": {
+    "companyName": {
+      "type": "string",
+      "title": "会社名",
+      "description": "企業の正式名称",
+      "minLength": 1
+    },
+    "website": {
+      "type": "string",
+      "title": "公式サイト",
+      "description": "企業の公式Webサイト",
+      "format": "uri"
+    },
+    "address": {
+      "type": "string",
+      "title": "所在地",
+      "description": "本社の所在地"
+    },
+    "business": {
+      "type": "string",
+      "title": "事業内容",
+      "description": "主な事業内容"
+    },
+    "sourceUrl": {
+      "type": "string",
+      "title": "情報源",
+      "description": "情報を確認したページのURL",
+      "format": "uri"
+    }
+  },
+
+  "required": [
+    "companyName",
+    "website",
+    "sourceUrl"
+  ]
+}

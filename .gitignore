@@ -1,0 +1,19 @@
+# 環境変数・秘密情報
+.env
+.env.*
+!.env.example
+
+# Nodeモジュール
+node_modules/
+
+# ログ
+*.log
+npm-debug.log*
+
+# 生成ファイル
+output/
+
+# OS・エディタ
+.DS_Store
+Thumbs.db
+.vscode/
