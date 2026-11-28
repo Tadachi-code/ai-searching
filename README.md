@@ -37,7 +37,7 @@ ai-research-tool/
 ## Setup
 - Node.js 22.x
 - npm
-```
+```powershell
 npm ci
 ```
 を忘れないで
